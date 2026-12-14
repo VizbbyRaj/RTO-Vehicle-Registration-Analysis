@@ -1,4 +1,4 @@
-# RTO Vehicle Registration Analysis (White Label)
+# RTO Vehicle Registration Analysis
 
 > **Power BI** · Travel & Mobility · Built for Automotive & policy analysts
 
